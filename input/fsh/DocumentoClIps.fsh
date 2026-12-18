@@ -1,9 +1,9 @@
 Profile: DocumentoClIps
 Parent: DocumentoCl
 Id: Composition-cl-ips
-Title: "Documento"
-Description: """Documento clínico utilizado para representar el conjunto de datos del Resumen Internacional de Pacientes (IPS). 
-Un documento de Resumen Internacional de Paciente (IPS) es un extracto de historia clínica electrónica que contiene información sanitaria esencial sobre un sujeto de atención. 
+Title: "Documento: Resumen Nacional de Paciente para Chile"
+Description: """Documento clínico utilizado para representar el conjunto de datos del Resumen Nacional de Paciente para Chile. 
+Un documento de Resumen Nacional de Paciente para Chile es un extracto de historia clínica electrónica que contiene información sanitaria esencial sobre un sujeto de atención. 
 El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especialidad y la afección; pero sigue siendo clínicamente relevante. Tal como se especifica en las normas EN 17269 e ISO 27269, está diseñado para apoyar el caso de uso de la «atención transfronteriza no planificada», pero no se limita a él. Pretende ser internacional, es decir, ofrecer soluciones genéricas para su aplicación global más allá de una región o país concretos.
 """
 
@@ -83,10 +83,8 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
 * section.code 1.. MS
 //* section.code only CodeableConcept
 * section.text 1.. MS
-* section.emptyReason ..0
-* section.emptyReason ^mustSupport = false
-* section.section ..0
-* section.section ^mustSupport = false
+* section.extension contains $section-notes named sectionNotes 0..1 MS
+* section.extension[sectionNotes] ^short = "Notas adicionales de la sección"
 * section contains
     sectionMedicamentos 1..1 MS and
     sectionAlergias 1..1 MS and
@@ -104,6 +102,7 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
     sectionFlagAlerts 0..1 and
     sectionDirectivasAvanzadas 0..1
 
+* section[sectionMedicamentos] obeys clips-comp-1
 * section[sectionMedicamentos] ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-explicit-type-name"
 * section[sectionMedicamentos] ^extension[=].valueString = "Sección"
 * section[sectionMedicamentos] ^short = "Sección de Resumen de Medicamentos IPS"
@@ -112,7 +111,7 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
 * section[sectionMedicamentos].title ^short = "Sección de Resumen de Medicamentos"
 * section[sectionMedicamentos].title ^definition = "Título de la sección específica.  Será parte de la renderización para uso dentro de la la tabla de contenidos.\r\n\r\nResumen de Medicamento "
 * section[sectionMedicamentos].code = loinc#10160-0
-* section[sectionMedicamentos].entry 1.. MS
+* section[sectionMedicamentos].entry 0.. MS
 * section[sectionMedicamentos].entry only Reference(MedicationStatement or MedicationRequest or MedicationAdministration or MedicationDispense or DocumentReference)
 * section[sectionMedicamentos].entry ^slicing.discriminator[0].type = #profile
 * section[sectionMedicamentos].entry ^slicing.discriminator[=].path = "resolve()"
@@ -124,14 +123,18 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
     prescripciones 0..*
 * section[sectionMedicamentos].entry[listMedicamentos] only Reference(RegMedicamentosClIps)
 * section[sectionMedicamentos].entry[prescripciones] only Reference(PrescripcionClIps)
+* section[sectionMedicamentos].emptyReason 0..1 MS
+* section[sectionMedicamentos].emptyReason ^short = "Razón por la que no hay entradas en la sección de medicamentos"
 
+
+* section[sectionAlergias] obeys clips-comp-1
 * section[sectionAlergias] ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-explicit-type-name"
 * section[sectionAlergias] ^extension[=].valueString = "Sección"
 * section[sectionAlergias] ^short = "Sección de Alergias e Intolerancias"
 * section[sectionAlergias] ^definition = "Esta sección documenta las alergias o intolerancias (afecciones) relevantes para ese paciente, describiendo el tipo de reacción (por ejemplo, erupción cutánea, anafilaxia, etc.); preferiblemente los agentes que la causan; y opcionalmente la criticidad y la certeza de la alergia."
 * section[sectionAlergias].title 1.. MS
 * section[sectionAlergias].code = loinc#48765-2
-* section[sectionAlergias].entry 1.. MS
+* section[sectionAlergias].entry 0.. MS
 * section[sectionAlergias].entry only Reference(AllergyIntolerance or DocumentReference)
 * section[sectionAlergias].entry ^slicing.discriminator[0].type = #profile
 * section[sectionAlergias].entry ^slicing.discriminator[=].path = "resolve()"
@@ -140,7 +143,10 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
 * section[sectionAlergias].entry ^definition = "Enumera las alergias o intolerancias (afecciones) relevantes para ese paciente, describiendo el tipo de reacción (por ejemplo, erupción cutánea, anafilaxia,..); preferiblemente los agentes que la causan; y opcionalmente la criticidad y la certeza de la alergia.\r\nComo mínimo, debe enumerar las alergias y reacciones adversas actualmente activas y cualquier historial relevante.\r\nEsta entrada se utilizará para documentar que no se dispone de información sobre alergias, o que no se conocen alergias"
 * section[sectionAlergias].entry contains alergias 1..* MS
 * section[sectionAlergias].entry[alergias] only Reference(AlergiaIntClIps)
+* section[sectionAlergias].emptyReason 0..1 MS
+* section[sectionAlergias].emptyReason ^short = "Razón por la que no hay entradas en la sección de alergias"
 
+* section[sectionProblemas] obeys clips-comp-1
 * section[sectionProblemas] ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-explicit-type-name"
 * section[sectionProblemas] ^extension[=].valueString = "Sección"
 * section[sectionProblemas] ^short = "Problemas de Salud"
@@ -359,3 +365,8 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
 * section[sectionDirectivasAvanzadas].entry contains advanceDirectivesConsent 0..*
 * section[sectionDirectivasAvanzadas].entry[advanceDirectivesConsent] only Reference(Consent)
 
+
+Invariant: clips-comp-1
+Description: "Debe existir el entry o emptyReason en caso de no estar presente"
+Severity: #error
+Expression: "(entry.reference.exists() or emptyReason.exists())"

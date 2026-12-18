@@ -9,13 +9,13 @@ name: ResumenClinicoPacienteChile
 title: Resumen Clínico del Paciente de Chile
 description: Guía IPS homologada para la realidad Chilena.
 status: active # draft | active | retired | unknown
-version: 1.0.0-ballot1
+version: 1.1.0-ballot2
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2024+
 releaseLabel: ballot
 # license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 jurisdiction: urn:iso:std:iso:3166#CL "Chile" # https://www.hl7.org/fhir/valueset-jurisdiction.html
-language: en
+language: es
 publisher:
   name: HL7 Chile
   url: http://hl7chile.cl
@@ -99,8 +99,9 @@ pages:
 #
 parameters:
   auto-oid-root: 2.16.840.1.113883.2.22.40.13
-  #ips-comparison: 2.0.1
+  ips-comparison: 2.0.1
   pin-canonicals: pin-multiples
+  i18n-default-lang: es
   #path-expansion-params: "Parameters-SNOMEDExpansionParameters.json"
 #   excludettl: true
 #   validation: [allow-any-extensions, no-broken-links]

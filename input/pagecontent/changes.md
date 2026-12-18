@@ -1,4 +1,17 @@
-### 0.7.0
+### 1.1.0
+
+*Template*: Por porblemas de seguridad en el template se cambio la base de fhir.base.template a fhir2.base.template 
+
+*Composition*: 
+  - Se corrige la obligatoriedad del entry en la secciones de Alergias, Medicamentos y Problemas.
+  - Se incluye constraint para incluir emptyReason en caso de no existir una referencia.
+  - Se cambia el título a: "Documento: Resumen Nacional de Paciente para Chile"
+  - Se incluye extension section-notes para notas adicionales a la sección
+
+*Paciente*:
+  - Se cambia el título a algo más descriptivo: "Paciente del Documento"
+
+### 1.0.0
 
  - Se corrigen errores de la Guía y se disminuyen advertencias asociadas a los ejemplos
  - Se elimina vinculación directa con Inmunización de ICVP

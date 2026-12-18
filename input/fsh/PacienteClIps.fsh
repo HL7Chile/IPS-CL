@@ -7,7 +7,7 @@ Alias: $personalPronouns = http://hl7.org/fhir/StructureDefinition/individual-pr
 Profile: PacienteCLIps
 Parent: PacienteCl
 Id: Paciente-cl-ips
-Title: "Paciente"
+Title: "Paciente del Documento"
 Description: "Perfil basado en IPS para paciente Chileno."
 
 //Alias: $CodeableConcept-uv-ips = http://hl7.org/fhir/uv/ips/StructureDefinition/CodeableConcept-uv-ips
