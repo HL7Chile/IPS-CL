@@ -34,7 +34,7 @@ Description: "Ejemplo sobre un documento clínico que representa un conjunto de 
 * section[sectionMedicamentos].title = "Medicamentos"
 * section[sectionMedicamentos].code.coding.system = loinc
 * section[sectionMedicamentos].code.coding.code = #10160-0
-* section[sectionMedicamentos].code.coding.display = "History of Medication use Narrative"
+* section[sectionMedicamentos].code.coding.display = "Uso de medicación: Paciente:Punto temporal:Hx:Narrativo:"
 * section[sectionMedicamentos].code.text = "Historial de uso de medicamentos"
 
 * section[sectionMedicamentos].text.status = #generated
@@ -46,7 +46,7 @@ Description: "Ejemplo sobre un documento clínico que representa un conjunto de 
 * section[sectionAlergias].title = "Alergias"
 * section[sectionAlergias].code.coding.system = loinc
 * section[sectionAlergias].code.coding.code = #48765-2
-* section[sectionAlergias].code.coding.display = "Allergies and adverse reactions Document"
+* section[sectionAlergias].code.coding.display = "Alergias y reacciones adversas: Paciente:Punto temporal:Tipo:Documento:"
 * section[sectionAlergias].code.text = "Documento de alergias y reacciones adversas"
 
 * section[sectionAlergias].text.status = #generated
@@ -57,7 +57,7 @@ Description: "Ejemplo sobre un documento clínico que representa un conjunto de 
 * section[sectionProblemas].title = "Problemas de salud - Condiciones"
 * section[sectionProblemas].code.coding.system = loinc
 * section[sectionProblemas].code.coding.code = #11450-4
-* section[sectionProblemas].code.coding.display = "Problem list - Reported"
+* section[sectionProblemas].code.coding.display = "Lista de problemas: Paciente:Punto temporal:Tipo:Nominal:Reported"
 * section[sectionProblemas].code.text = "Lista de problemas"
 
 * section[sectionProblemas].text.status = #generated
