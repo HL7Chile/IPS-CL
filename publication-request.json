@@ -1,8 +1,8 @@
 {
     "package-id": "hl7.fhir.cl.clips",
-    "version": "1.0.0-ballot1",
-    "desc": "Versión Corregida Post Conectaton y publicada para su uso",
-    "path": "https://hl7chile.cl/fhir/ig/clips/1.0.0-ballot1",
+    "version": "1.1.0-ballot2",
+    "desc": "Versión Corregida Pre Conectaton 2027 y con template actualizado",
+    "path": "https://hl7chile.cl/fhir/ig/clips/1.1.0-ballot2",
     "changes": "changes.html",
     "status": "ballot",
     "sequence": "STU3",
