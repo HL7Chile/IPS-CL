@@ -72,9 +72,9 @@ El conjunto de datos IPS es mínimo y no exhaustivo; independiente de la especia
 * event[careProvisioningEvent].period MS
 
 * section 1.. MS
-* section ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-explicit-type-name"
-* section ^extension[=].valueString = "Sección"
-* section ^slicing.discriminator[0].type = #pattern
+// * section ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-explicit-type-name"
+// * section ^extension[=].valueString = "Sección"
+* section ^slicing.discriminator[0].type = #value
 * section ^slicing.discriminator[=].path = "code"
 * section ^slicing.ordered = false
 * section ^slicing.rules = #open
