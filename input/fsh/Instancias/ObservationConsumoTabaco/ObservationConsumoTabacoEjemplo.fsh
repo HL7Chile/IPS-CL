@@ -12,7 +12,7 @@ Description: "Ejemplo de una observación sobre el consumo de tabaco del pacient
 * category[historialSocial] = CategorySocialHistory
 
 * code
-  * coding = loinc#72166-2 "Tobacco smoking status"
+  * coding = loinc#72166-2 "Estado de tabaquismo: Paciente:Punto temporal:Tipo:Nominal:"
   * text = "Estado de tabaquismo"
 //* code.coding.system = loinc
 //* code.coding.code = #72166-2
@@ -23,7 +23,7 @@ Description: "Ejemplo de una observación sobre el consumo de tabaco del pacient
 * performer = Reference(PrestadorMedFamiliarClIpsEjemplo)
 
 * valueCodeableConcept
-  * coding = snomed#428041000124106 "Occasional tobacco smoker"
+  * coding = snomed#428041000124106 "Occasional tobacco smoker (finding)"
   * text = "Fumador ocasional de tabaco"
 //* valueCodeableConcept.coding.system = snomed
 //* valueCodeableConcept.coding.code = #428041000124106

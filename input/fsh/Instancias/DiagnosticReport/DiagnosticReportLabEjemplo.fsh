@@ -16,7 +16,7 @@ Description: "Ejemplo de un reporte de un estudio diagnóstico de alguna enferme
   * text = "Laboratorio"
 
 * code
-  * coding = loinc#11502-2 "Laboratory report" //codigo del informe de diagnostico
+  * coding = loinc#11502-2 "Reporte de laboratorio: Paciente:Punto temporal:Tipo:Documento:" //codigo del informe de diagnostico
   * text = "Reporte de laboratorio"
 
 * subject = Reference(PacienteClIpsEjemplo)

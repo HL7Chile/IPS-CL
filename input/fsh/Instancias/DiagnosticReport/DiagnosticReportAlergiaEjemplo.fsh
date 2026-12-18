@@ -16,7 +16,7 @@ Description: "Ejemplo de un reporte de un estudio diagnóstico de las alergias q
   * text = "Otra categoría"
 
 * code
-  * coding = loinc#10155-0 "History of allergies, reported" //codigo que describe el informe de diagnostico
+  * coding = loinc#10155-0 "Alergias: Paciente:Punto temporal:Hx:Narrativo:" //codigo que describe el informe de diagnostico
   * text = "Historial de alergias, reportado"
 
 * subject = Reference(PacienteClIpsEjemplo)

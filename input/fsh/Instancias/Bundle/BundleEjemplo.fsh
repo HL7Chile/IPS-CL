@@ -56,7 +56,7 @@ Usage: #inline
 * status = #final
 
 * type
-  * coding = loinc#60591-5 "Patient summary Document"
+  * coding = loinc#60591-5 "Resumen del paciente: Paciente:Punto temporal:Tipo:Documento:"
   * text = "Documento resumen del paciente"
 
 * subject = Reference(urn:uuid:a4104fff-1237-4cc4-8b7e-6c4c235f282a)
@@ -78,7 +78,7 @@ Usage: #inline
 * section[0].title = "Medicamentos"
 * section[=].code.coding.system = loinc
 * section[=].code.coding.code = #10160-0
-* section[=].code.coding.display = "History of Medication use Narrative"
+* section[=].code.coding.display = "Uso de medicación: Paciente:Punto temporal:Hx:Narrativo:"
 * section[=].code.text = "Historial de uso de medicamentos"
 * section[=].text.status = #generated
 * section[=].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li><div><b>Medication Name</b>: Aspirina (medicamento)</div><div><b>Code</b>: <span>7947003</span></div><div><b>Status</b>: <span>completed, started 2019-02-04</span></div><div>Instructions: Administrar 500 mg por 3 días</div></li></ul></div>"
@@ -87,7 +87,7 @@ Usage: #inline
 * section[+].title = "Alergias"
 * section[=].code.coding.system = loinc
 * section[=].code.coding.code = #48765-2
-* section[=].code.coding.display = "Allergies and adverse reactions Document"
+* section[=].code.coding.display = "Alergias y reacciones adversas: Paciente:Punto temporal:Tipo:Documento:"
 * section[=].code.text = "Documento de alergias y reacciones adversas"
 * section[=].text.status = #generated
 * section[=].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li><div><b>Allergy Name</b>: Hierro y Clotrimazol</div><div><b>Verification Status</b>: Confirmado</div><div><b>Reaction</b>: <span>Gastritis y Dermatitis inflamatoria</span></div></li></ul></div>"
@@ -96,7 +96,7 @@ Usage: #inline
 * section[+].title = "Problemas de salud - Condiciones"
 * section[=].code.coding.system = loinc
 * section[=].code.coding.code = #11450-4
-* section[=].code.coding.display = "Problem list - Reported"
+* section[=].code.coding.display = "Lista de problemas: Paciente:Punto temporal:Tipo:Nominal:Reported"
 * section[=].code.text = "Lista de problemas"
 * section[=].text.status = #generated
 * section[=].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li><div><b>Condition Name</b>: Hipertensión esencial benigna</div><div><b>Code</b>: <span>1201005</span></div><div><b>Status</b>: <span>Activa</span></div></li></ul></div>"

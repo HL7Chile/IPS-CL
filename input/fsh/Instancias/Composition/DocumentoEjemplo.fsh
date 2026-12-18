@@ -12,7 +12,7 @@ Description: "Ejemplo sobre un documento clínico que representa un conjunto de 
 * status = #final
 
 * type
-  * coding = loinc#60591-5 "Patient summary Document"
+  * coding = loinc#60591-5 "Resumen del paciente: Paciente:Punto temporal:Tipo:Documento:"
   * text = "Documento resumen del paciente"
 
 * subject = Reference(PacienteClIpsEjemplo)

@@ -12,7 +12,7 @@ Description: "Ejemplo de una observación sobre el consumo de alcohol del pacien
 
 * category[historialSocial] = CategorySocialHistory
 * code
-  * coding = loinc#74013-4 "Alcoholic drinks per day"
+  * coding = loinc#74013-4 "Bebidas alcohólicas por D: Paciente:Punto temporal:NRat:Cuantitativo:"
   * text = "Bebidas alcohólicas por día"
 //* code.coding.system = loinc
 //* code.coding.code = #74013-4

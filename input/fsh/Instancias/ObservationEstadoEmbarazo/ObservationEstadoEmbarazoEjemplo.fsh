@@ -10,7 +10,7 @@ Description: "Ejemplo de una observación sobre el estado del embarazo"
 * status = #final
 
 * code
-  * coding = loinc#82810-3 "Pregnancy status"
+  * coding = loinc#82810-3 "Estado de embarazo: Paciente:Punto temporal:Tipo:Nominal:"
   * text = "Estado de embarazo"
 //* code.coding.system = loinc
 //* code.coding.code = #82810-3
@@ -21,7 +21,7 @@ Description: "Ejemplo de una observación sobre el estado del embarazo"
 * performer = Reference(PrestadorMedFamiliarClIpsEjemplo)
 
 * valueCodeableConcept
-  * coding = snomed#77386006 "Pregnancy"
+  * coding = snomed#77386006 "Pregnant"
   * text = "Embarazada"
 //* valueCodeableConcept.coding.system = snomed
 //* valueCodeableConcept.coding.code = #77386006
