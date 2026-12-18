@@ -24,5 +24,5 @@ Description: "Ejemplo de una observación sobre el consumo de alcohol del pacien
 
 * valueQuantity.value = 2
 * valueQuantity.system = ucum
-* valueQuantity.code = #d
+* valueQuantity.code = #/d
 * valueQuantity.unit = "Copas de vino por día" //2 copas de vino por dia
